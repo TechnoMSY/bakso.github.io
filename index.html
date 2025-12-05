@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Warung Bakso Online</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="login">
+    <header class="hero hero--split">
+      <div class="hero__content">
+        <p class="eyebrow">Warung Bakso Online</p>
+        <h1>Masuk ke akunmu</h1>
+        <p>
+          Akses dashboard admin untuk memperbarui menu, atau lanjutkan belanja bakso favoritmu
+          dengan akun pelanggan.
+        </p>
+        <div class="cta-links">
+          <a class="pill-link" href="admin.html">Masuk ke Dashboard Admin</a>
+          <a class="pill-link pill-link--ghost" href="pembeli.html">Masuk ke Halaman Pembeli</a>
+        </div>
+      </div>
+      <div class="hero__forms">
+        <section class="card glass">
+          <div class="card__header">
+            <span class="badge">🔐</span>
+            <div>
+              <h2>Masuk</h2>
+              <p class="muted">Kelola penjualan atau lanjut belanja</p>
+            </div>
+          </div>
+          <form id="loginForm">
+            <label>
+              Role
+              <select id="loginRole">
+                <option value="pembeli">Pembeli</option>
+                <option value="admin">Admin</option>
+              </select>
+            </label>
+            <label>
+              Username
+              <input type="text" id="loginUsername" required />
+            </label>
+            <label>
+              Password
+              <input type="password" id="loginPassword" required />
+            </label>
+            <button type="submit">Masuk</button>
+            <p class="form-hint">Admin default: admin / admin123</p>
+          </form>
+          <ul class="benefit-list">
+            <li>📦 Update stok & promo real-time</li>
+            <li>🛒 Pembeli cek menu dan pesan cepat</li>
+          </ul>
+        </section>
+
+        <section class="card glass cta-card">
+          <div class="card__header">
+            <span class="badge badge--accent">✨</span>
+            <div>
+              <h2>Belum punya akun?</h2>
+              <p class="muted">Registrasi pembeli baru hanya perlu 1 menit.</p>
+            </div>
+          </div>
+          <p>
+            Simpan riwayat transaksi, dapatkan promo spesial, dan nikmati pengalaman belanja bakso
+            terbaik secara online.
+          </p>
+          <a class="pill-link" href="register.html">Daftar Sekarang</a>
+        </section>
+      </div>
+    </header>
+
+    <template id="productTemplate">
+      <article class="product-card">
+        <img alt="Bakso" />
+        <div>
+          <h4></h4>
+          <p class="description"></p>
+          <strong class="price"></strong>
+          <button></button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

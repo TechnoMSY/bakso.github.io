@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Halaman Pembeli - Warung Bakso</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="pembeli">
+    <header class="app-bar">
+      <div class="app-bar__brand">
+        <span class="badge badge--accent">🥢</span>
+        <div>
+          <p class="eyebrow">Warung Bakso</p>
+          <strong>Customer Hub</strong>
+        </div>
+      </div>
+      <button class="ghost" data-action="logout">Keluar</button>
+    </header>
+
+    <main class="dashboard card">
+      <div class="dashboard__header">
+        <div>
+          <p class="eyebrow">Selamat datang kembali</p>
+          <h2>Halo, <span id="buyerName"></span></h2>
+        </div>
+      </div>
+      <p class="user-subtitle">
+        Pantau menu terbaru, cek status pesanan, dan nikmati promo spesial pelanggan setia.
+      </p>
+
+      <div class="user-stats">
+        <article class="stat-card">
+          <p>Total Pesanan</p>
+          <strong id="orderCount">0</strong>
+        </article>
+        <article class="stat-card">
+          <p>Pesanan Terakhir</p>
+          <strong id="lastOrder">-</strong>
+        </article>
+        <article class="stat-card">
+          <p>Menu Favorit</p>
+          <strong id="favoriteMenu">-</strong>
+        </article>
+      </div>
+
+      <div class="user-panels">
+        <div class="panel card subtle">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Menu Aktif</p>
+              <h3>Menu Bakso</h3>
+            </div>
+            <span class="badge badge--ghost">Beli dulu, bayar nanti</span>
+          </div>
+          <div id="userProductList" class="card-list"></div>
+        </div>
+
+        <div class="panel card subtle">
+          <div class="panel__header">
+            <div>
+              <p class="eyebrow">Riwayat</p>
+              <h3>Pesanan Saya</h3>
+            </div>
+            <span class="badge badge--ghost" id="orderBadge">0 pesanan</span>
+          </div>
+          <ul id="orderHistory" class="order-list"></ul>
+        </div>
+      </div>
+    </main>
+
+    <div id="orderDetailModal" class="modal">
+      <div class="modal__content">
+        <button class="modal__close" data-close-modal="order" aria-label="Tutup detail">
+          ×
+        </button>
+        <div class="modal__body">
+          <img data-detail="image" alt="Bakso" />
+          <div>
+            <p class="eyebrow">Detail Pesanan</p>
+            <h3 data-detail="name"></h3>
+            <p class="price" data-detail="price"></p>
+            <p class="description" data-detail="description"></p>
+            <dl class="order-meta">
+              <div>
+                <dt>ID Pesanan</dt>
+                <dd data-detail="order-id"></dd>
+              </div>
+              <div>
+                <dt>Tanggal</dt>
+                <dd data-detail="order-date"></dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <template id="productTemplate">
+      <article class="product-card">
+        <img alt="Bakso" />
+        <div>
+          <h4></h4>
+          <p class="description"></p>
+          <strong class="price"></strong>
+          <button></button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

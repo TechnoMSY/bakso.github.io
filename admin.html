@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin - Warung Bakso</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="admin">
+    <header class="app-bar">
+      <div class="app-bar__brand">
+        <span class="badge">🍜</span>
+        <div>
+          <p class="eyebrow">Warung Bakso</p>
+          <strong>Dashboard Admin</strong>
+        </div>
+      </div>
+      <div class="app-bar__actions">
+        <span id="adminName" class="app-bar__user"></span>
+        <button class="ghost" data-action="logout">Keluar</button>
+      </div>
+    </header>
+
+    <main class="dashboard card">
+      <div class="dashboard__header">
+        <div>
+          <p class="eyebrow">Manajemen Menu</p>
+          <h2>Tambah atau ubah penawaran bakso</h2>
+        </div>
+      </div>
+      <form id="productForm" class="grid-2">
+        <label>
+          Nama Bakso
+          <input type="text" id="productName" required />
+        </label>
+        <label>
+          Harga (Rp)
+          <input type="number" id="productPrice" min="0" required />
+        </label>
+        <label class="grid-full">
+          URL Gambar
+          <input type="url" id="productImage" placeholder="https://..." required />
+        </label>
+        <label class="grid-full">
+          Deskripsi
+          <textarea id="productDescription" rows="3" required></textarea>
+        </label>
+        <button type="submit" class="grid-full">Tambah Menu</button>
+      </form>
+
+      <div class="panel card subtle">
+        <div class="panel__header">
+          <div>
+            <p class="eyebrow">Menu Aktif</p>
+            <h3>Daftar Menu</h3>
+          </div>
+        </div>
+        <div id="adminProductList" class="card-list"></div>
+      </div>
+    </main>
+
+    <template id="productTemplate">
+      <article class="product-card">
+        <img alt="Bakso" />
+        <div>
+          <h4></h4>
+          <p class="description"></p>
+          <strong class="price"></strong>
+          <button></button>
+        </div>
+      </article>
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

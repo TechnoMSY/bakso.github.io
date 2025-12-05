@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrasi Pembeli - Warung Bakso</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="register">
+    <header class="hero hero--split">
+      <div class="hero__content">
+        <a class="pill-link pill-link--ghost" href="index.html">← Kembali ke halaman masuk</a>
+        <p class="eyebrow">Registrasi Pembeli</p>
+        <h1>Buat akun bakso favoritmu</h1>
+        <p>
+          Dengan akun bakso kamu bisa menyimpan pesanan, melacak riwayat, dan menerima promo
+          eksklusif langsung dari admin.
+        </p>
+        <ul class="benefit-list">
+          <li>⚡ Proses pemesanan lebih cepat</li>
+          <li>💬 Notifikasi stok & menu baru</li>
+          <li>🎁 Promo pelanggan setia</li>
+        </ul>
+      </div>
+
+      <section class="card glass">
+        <div class="card__header">
+          <span class="badge badge--accent">📝</span>
+          <div>
+            <h2>Form Registrasi</h2>
+            <p class="muted">Isi data dengan benar untuk pengalaman terbaik.</p>
+          </div>
+        </div>
+        <form id="registerForm">
+          <label>
+            Nama Lengkap
+            <input type="text" id="registerName" name="fullName" required />
+          </label>
+          <label>
+            Username
+            <input type="text" id="registerUsername" name="username" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="registerPassword" name="password" required />
+          </label>
+          <button type="submit">Daftar</button>
+        </form>
+        <p class="login-switch">
+          Sudah punya akun? <a href="index.html">Masuk di sini</a>.
+        </p>
+      </section>
+    </header>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
